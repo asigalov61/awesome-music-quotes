@@ -11,5 +11,12 @@
 
 ***
 
+## Attribution
+
+* All quotes in this list are a courtesy of their respective authors
+* Artwork was created with OpenAI Astra 6.3 AI Model
+
+***
+
 ### Project Los Angeles
 ### Tegridy Code 2026
