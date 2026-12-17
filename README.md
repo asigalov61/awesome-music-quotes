@@ -1,6 +1,8 @@
 # Awesome Music Quotes
 ## A curated collection of carefully selected meanigful music quotes
 
+<img width="1254" height="1254" alt="awesome-music-quotes" src="https://github.com/user-attachments/assets/bd4a37f8-322c-4634-8f89-8fa5f53c6c4c" />
+
 ***
 
 ### 1) *"Music never allows falsehoods for even the deaf hear flat notes!"* ```---Alex Lev of Project Los Angeles```
