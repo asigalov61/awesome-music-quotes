@@ -13,6 +13,8 @@
 
 ### 4) *"You alone can make my song take flight. Help me make the music of the night."* ```--- Music of the Night```
 
+### 7) *"Whether singing with abandon at karaoke, shedding tears over a film score, losing oneself in Chopin's piano music, or listening in solemn silence to contemporary music in an almost empty concert hall, perhaps beneath these seemingly different experiences lies the same longing: the hope of encountering something sacred beyond the ordinary world."* ```--- Inspired by Akio Okada, A History of Western Music```
+
 ***
 
 ## Attribution
