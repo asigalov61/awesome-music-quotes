@@ -7,7 +7,9 @@
 
 ### 1) *"Music never allows falsehoods for even the deaf hear flat notes!"* ```---Alex Lev of Project Los Angeles```
 
-### 2) *“Leave no meaningful note behind.”* ```--- Alex Lev of Project Los Angeles and OpenAI Astra 6.3```
+### 2) *“Leave no meaningful note behind.”* ```--- From conversations of Alex Lev of Project Los Angeles and OpenAI Astra 6.3```
+
+### 3) *"Music is the gift I give to you!"* ```--- Family Guy, Season 4 Episode 23 (“Deep Throats”), Phantom of the Opera parody scene```
 
 ***
 
