@@ -11,6 +11,8 @@
 
 ### 3) *"Music is the gift I give to you!"* ```--- Family Guy, Season 4 Episode 23 (“Deep Throats”), Phantom of the Opera parody scene```
 
+### 4) *"You alone can make my song take flight. Help me make the music of the night."* ```--- Music of the Night```
+
 ***
 
 ## Attribution
