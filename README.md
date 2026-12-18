@@ -13,7 +13,13 @@
 
 ### 4) *"You alone can make my song take flight. Help me make the music of the night."* ```--- Music of the Night```
 
-### 7) *"Whether singing with abandon at karaoke, shedding tears over a film score, losing oneself in Chopin's piano music, or listening in solemn silence to contemporary music in an almost empty concert hall, perhaps beneath these seemingly different experiences lies the same longing: the hope of encountering something sacred beyond the ordinary world."* ```--- Inspired by Akio Okada, A History of Western Music```
+### 5) *"I believe that to understand a field deeply and create something new and valuable within it, we need, above all, a sensitivity to beauty. This is as true of an art like music as it is of a science like mathematics. “Pursue only beauty and truth, and forget the rest.” These words are attributed to the great jazz pianist Bill Evans. I make my living developing scientific methods for designing musical instruments, and I always carry those words in my heart."* ```--- Eiji Tominaga (富永 英嗣), Yamaha Corporation, translated from Japanese```
+
+### 6) *"Just like that bluebird / Oh I’ll be free"* ```--- David Bowie, “Lazarus” (2015)```
+
+### 7) *"Every resonance eventually fades. What remains is the desire to keep creating, to keep moving, and perhaps, one day, to become as free as the bluebird."* ```--- bBSonicLab, bBpiano README, inspired by David Bowie’s “Lazarus”```
+
+### 8) *"Whether singing with abandon at karaoke, shedding tears over a film score, losing oneself in Chopin's piano music, or listening in solemn silence to contemporary music in an almost empty concert hall, perhaps beneath these seemingly different experiences lies the same longing: the hope of encountering something sacred beyond the ordinary world."* ```--- Inspired by Akio Okada, A History of Western Music```
 
 ***
 
