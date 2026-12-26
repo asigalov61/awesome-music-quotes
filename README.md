@@ -5,6 +5,8 @@
 
 ***
 
+### 0) *"A good musician always listens."* ```---Alex Lev of Project Los Angeles```
+
 ### 1) *"Music never allows falsehoods for even the deaf hear flat notes!"* ```---Alex Lev of Project Los Angeles```
 
 ### 2) *“Leave no meaningful note behind.”* ```--- From conversations of Alex Lev of Project Los Angeles and OpenAI Astra 6.3```
