@@ -1,5 +1,5 @@
 # Awesome Music Quotes
-## Everything begins with a dream! :)
+## Everything begins with a dream...
 
 <img width="1254" height="1254" alt="awesome-music-quotes" src="./awesome-music-quotes.png" />
 
